@@ -1,0 +1,56 @@
+# Flutter/Dart build files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+
+# Android / Gradle
+android/.gradle/
+android/app/build/
+.gradle/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace
+ios/Runner.xcodeproj/project.xcworkspace/
+
+# macOS
+macos/Pods/
+macos/Flutter/ephemeral/
+macos/Flutter/Flutter.framework
+macos/Flutter/Flutter.podspec
+
+# Windows
+windows/flutter/
+
+# Linux
+linux/flutter/
+
+# Web
+web/.dart_tool/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local config files (IMPORTANT - do not upload secrets)
+.env
+local.properties
+firebase.json
+
+# Obfuscation / mapping
+app.*.map.json
+app.*.symbols
